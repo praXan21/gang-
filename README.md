@@ -1,4 +1,4 @@
 # gang-
 my first Git repository
 <br>
-AUthor - Prsan
+AUthor - Prsan (son)
